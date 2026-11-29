@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="126" y1="68" x2="757" y2="756" gradientUnits="userSpaceOnUse"><stop stop-color="#344345"/><stop offset=".46" stop-color="#1A2424"/><stop offset="1" stop-color="#0A0E0E"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-324 258 -244 -306 558 276)" gradientUnits="userSpaceOnUse"><stop stop-color="#9AC0AB" stop-opacity=".75"/><stop offset=".4" stop-color="#628979" stop-opacity=".28"/><stop offset="1" stop-color="#14201F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sphere" x1="373" y1="303" x2="533" y2="489" gradientUnits="userSpaceOnUse"><stop stop-color="#F0D9A4"/><stop offset=".31" stop-color="#A4B8A6"/><stop offset=".72" stop-color="#506D67"/><stop offset="1" stop-color="#233B3B"/></linearGradient>
+    <linearGradient id="plinth" x1="450" y1="501" x2="450" y2="659" gradientUnits="userSpaceOnUse"><stop stop-color="#8EA58D"/><stop offset="1" stop-color="#273B3A"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h900v800H0z"/><path fill="url(#glow)" d="M0 0h900v800H0z"/>
+  <path d="M224 589h452v73H224z" fill="url(#plinth)"/><path d="M224 588h452v15H224z" fill="#BDD3B2" fill-opacity=".4"/>
+  <circle cx="453" cy="410" r="113" fill="url(#sphere)"/>
+  <circle cx="453" cy="410" r="112" stroke="#E5E7CD" stroke-opacity=".49" stroke-width="2"/>
+  <path d="M401 354c22-26 60-39 92-30" stroke="#FFF6D6" stroke-opacity=".71" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="450" cy="453" fill="#182824" fill-opacity=".62" rx="62" ry="31"/>
+  <path d="M223 662h455v1H223z" fill="#B2C1A3" fill-opacity=".28"/>
+  <path d="M132 204v168m0-168h179M768 204v168m0-168H589" stroke="#B8D0BA" stroke-opacity=".23"/>
+  <path d="M163 101h146v1H163zm0 13h91v1h-91z" fill="#D9E1C5" fill-opacity=".56"/>
+  <circle cx="716" cy="505" r="3" fill="#E7DCA8"/><circle cx="688" cy="469" r="2" fill="#E7DCA8"/><circle cx="250" cy="462" r="3" fill="#E7DCA8"/>
+</svg>

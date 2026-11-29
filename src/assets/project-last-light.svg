@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="640" y1="0" x2="640" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#453537"/><stop offset=".43" stop-color="#B15A3B"/><stop offset=".7" stop-color="#E58955"/><stop offset="1" stop-color="#22201F"/></linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(-330 221 -217 -324 864 404)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFBA77" stop-opacity=".89"/><stop offset=".35" stop-color="#F38351" stop-opacity=".33"/><stop offset="1" stop-color="#F38351" stop-opacity="0"/></radialGradient>
+    <linearGradient id="land" x1="614" y1="512" x2="614" y2="794" gradientUnits="userSpaceOnUse"><stop stop-color="#302823"/><stop offset="1" stop-color="#101011"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v800H0z"/><path fill="url(#sun)" d="M0 0h1280v800H0z"/>
+  <circle cx="866" cy="410" r="112" fill="#FFC17F" fill-opacity=".72"/>
+  <path d="m0 533 181-134 88 56 157-189 112 138 128-97 112 92 132-142 94 97 76-85v531H0V533Z" fill="#43372F" fill-opacity=".78"/>
+  <path d="m0 586 185-100 133 62 142-120 133 117 120-63 169 80 171-121 107 47 120-45v357H0V586Z" fill="url(#land)"/>
+  <path d="M0 637c147-27 246 21 416-8 147-26 278-12 401 13 173 35 299-5 463-27v185H0V637Z" fill="#171716"/>
+  <path d="M836 523c-43 46-69 107-78 183h171c-9-78-38-138-93-183Z" fill="#0B0B0B"/>
+  <path d="M823 533c-3-33 3-54 20-61 19-8 39 6 41 34 2 30-13 51-33 53-16 1-27-9-28-26Z" fill="#111010"/>
+  <path d="M0 743h1280v57H0z" fill="#0A0B0B" fill-opacity=".78"/>
+  <path d="M70 695h198v1H70zm0 12h89v1H70z" fill="#F1BA8D" fill-opacity=".49"/>
+</svg>
